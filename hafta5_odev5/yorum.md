@@ -1,0 +1,3 @@
+TURBO renk paletini x ray görüntülerindeki farklı yoğunluk seviyelerini belirgin renk geçişleriyle gösterebildiği için ve mavi, yeşil, sarı ve kırmızı gibi çeşitli renkler sayesinde detayların ve nesne sınırlarının daha kolay fark edilmesini sağladığı için seçtim. 
+
+Orijinal görüntüde renkler metal gibi madde türlerini gösterirken oluşturduğum görüntüde renkler sadece piksel parlaklıklarına göre belirlendiği için madde türü belirginliği kaybolmuş.
