@@ -1,0 +1,3 @@
+0,8 eşiği (yüksek seçicilik): Yalnızca şablona neredeyse birebir uyan sağlam ve düz parçaları yakalar (18 tespit). Hafif eğik veya kenarı kusurlu parçaları elediği için yanlış pozitif üretmez ama eksik tespit (false negative) yapar.
+0,6 eşiği (yüksek duyarlılık): Toleransı genişlettiği için hafif açılı veya küçük kusurlu 1 parçayı daha tespit eder (19 tespit). Ancak eşik daha aşağı çekilirse boş ceplerdeki gölgeleri veya ters parçaların simetrik kısımlarını yanlışlıkla parça sanma riski doğar.
+Tek şablon sınırı: Her iki eşikte de boş cepler ile 90°/180° ters dönmüş parçalar düz şablonla eşleşmediği için tespit dışı kalır; bu yüzden ikinci aşamada döndürülmüş şablonlarla cep bazlı kontrol yapılır.
