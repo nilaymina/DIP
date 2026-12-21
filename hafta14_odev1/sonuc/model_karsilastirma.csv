@@ -1,0 +1,4 @@
+Model,Doğruluk (%)
+Linear SVM,89.86
+RBF SVM,88.51
+RTrees,89.19
